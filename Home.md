@@ -5,5 +5,18 @@
 3. The Open Moodle Page button will bring you to a new browser to the modules Moodle page.
 4. The settings icon in the top right will direct you to the settings page.
 
+## Settings Page:
+1. The settings page only consists of the time limit enabler.
+2. Turning it only will turn on the time limit in the game and vice versa.
+3. Clicking the save settings button will save your choice.
+
 ## Quiz Page:
-1.
+1. You will be shown a question and all you have to do is answer it in the options below.
+2. You will be shown 4 answers with only one of those being correct.
+3. The settings icon in the top right will direct you to the settings page.
+4. If the time limit is enabled from the settings page then there will be a 10 second timer in the quiz with you having 10 seconds to select an answer.
+5. A button that will direct you to the leaderboard page is below the answers.
+
+## Leaderboard Page
+1. The leaderboard page will display all the players scores in descending order.
+2. The only thing the user can do is clear the leaderboard if they want by clicking the button.
