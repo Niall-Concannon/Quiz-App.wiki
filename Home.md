@@ -1,3 +1,3 @@
-Welcome to the Quiz-App wiki!
-# User Guide:
+# Welcome to the Quiz-App wiki!
+## User Guide:
 Home Page
